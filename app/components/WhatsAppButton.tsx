@@ -9,10 +9,10 @@ export default function WhatsAppButton() {
       aria-label="Chat on WhatsApp"
       style={{
         position: "fixed",
-        bottom: "2rem",
-        right: "2rem",
-        width: "60px",
-        height: "60px",
+        bottom: "calc(env(safe-area-inset-bottom, 0px) + 80px)",
+        right: "1.2rem",
+        width: "54px",
+        height: "54px",
         background: "linear-gradient(135deg, #25d366, #128c7e)",
         borderRadius: "50%",
         display: "flex",
